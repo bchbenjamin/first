@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Area_X
+comment0.text=\ Write\ a\ program\ in\ java\ to\ calculate\ and\ display\ the\ area\ of\ a\ square,\ rectangle,\ circle\ and\ triangle\ using\ the\ \r\nfollowing\ functions\r\n\r\npublic\ void\ square(int\ s)\r\npublic\ int\ rectangle(int\ l,\ int\ b)\r\npublic\ double\ circle(double\ r)\r\npublic\ double\ triangle(double\ b,\ double\ h)\r\n\r\nWrite\ a\ main\ method\ to\ create\ an\ object\ and\ call\ the\ above\ functions
+comment1.params=s
+comment1.target=void\ square(int)
+comment2.params=l\ b
+comment2.target=int\ rectangle(int,\ int)
+comment3.params=r
+comment3.target=double\ circle(double)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

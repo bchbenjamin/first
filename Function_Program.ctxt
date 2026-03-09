@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Function_Program
+comment1.params=x\ y
+comment1.target=void\ sum(int,\ int)
+comment2.params=m\ n
+comment2.target=int\ prod(int,\ int)
+comment3.params=a\ b
+comment3.target=int\ diff(int,\ int)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

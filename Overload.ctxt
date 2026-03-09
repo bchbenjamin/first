@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Overload
+comment0.text=\ Design\ a\ class\ to\ overload\ a\ function\ as\ follows\r\nvoid\ compare(int,int){compare\ 2\ integer\ values\ and\ print\ the\ greater\ one}\r\nvoid\ compare(char,char){to\ compare\ the\ numerical\ value\ and\ print\ with\ }\r\n
+comment1.params=a\ b
+comment1.target=void\ compare(int,\ int)
+comment2.params=a\ b
+comment2.target=void\ compare(char,\ char)
+comment3.params=a\ b
+comment3.target=void\ compare(java.lang.String,\ java.lang.String)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

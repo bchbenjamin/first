@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Volume_X
+comment0.text=\ Write\ a\ class\ with\ the\ name\ Volume\ that\ computes\ the\ volume\ of\ a\ cube,a\ sphere\ and\ a\ cuboid\ \r\nusing\ the\ following\ functions\r\nvoid\ cube(int\ s)\r\ndouble\ sphere(double\ r)\r\nint\ cuboid(int\ l,\ int\ b,\ int\ h)\r\n\r\nFormula\ \:-\r\ncube\ \=\ s*s*s\r\nsphere\ \=\ 4/3*(22/7)*r*r*r\r\ncuboid\ \=\ l*b*h\r\n\r\nWrite\ a\ main\ method\ to\ create\ an\ object\ and\ call\ the\ above\ functions
+comment1.params=s
+comment1.target=void\ cube(int)
+comment2.params=r
+comment2.target=double\ sphere(double)
+comment3.params=l\ b\ h
+comment3.target=int\ cuboid(int,\ int,\ int)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5
